@@ -1,0 +1,7 @@
+pytest>=8.0.0
+# Dependencias opcionales para ejecución distribuida y en GCP / Cloud Composer:
+# pyspark>=3.5.0
+# apache-airflow>=2.9.0
+# apache-airflow-providers-google>=10.18.0
+# google-cloud-bigquery>=3.20.0
+# google-cloud-storage>=2.16.0
